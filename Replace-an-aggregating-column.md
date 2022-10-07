@@ -46,7 +46,7 @@ ALTER TABLE stat RENAME COLUMN sum TO sum1
 3. Add new column before existing, each shard
 
 ```sql
-ALTER TABLE stat ADD COLUMN sum UInt64 BEFORE sum1
+ALTER TABLE stat ADD COLUMN sum UInt64 AFTER sum1
 ```
 
 4. Write to new column from the view, each inserting node
